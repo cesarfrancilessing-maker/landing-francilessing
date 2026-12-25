@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://d3v1cntbm589mp.cloudfront.net/sitemap.xml
