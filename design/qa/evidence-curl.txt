@@ -1,0 +1,20 @@
+$ curl -sI https://francilessing.devs.dev/
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 63
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+content-type: text/html; charset=utf-8
+date: Sat, 26 Dec 2026 08:32:02 GMT
+etag: "4c2317fbec0d23c7f65f1d2c1be82e35"
+last-modified: Sat, 26 Dec 2026 08:30:59 GMT
+server: Vercel
+strict-transport-security: max-age=63072000
+x-vercel-cache: HIT
+x-vercel-id: gru1::g2r6t-1798273922855-5b183dbd047d
+content-length: 15806
+
+
+$ curl -s https://francilessing.devs.dev/ | grep -i '<title>'
+  <title>Francilessing Corp — Automatización con agentes de IA para negocios reales</title>
