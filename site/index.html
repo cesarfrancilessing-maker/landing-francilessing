@@ -1,25 +1,34 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Francilessing Corp — Automatización con agentes de IA para negocios reales</title>
   <meta name="description" content="Francilessing Corp: sistemas multiagente en producción, Social CRM propio con datos locales y automatización de flujos con n8n, AWS y Cloudflare. Argentina, desde 2026.">
-  <link rel="canonical" href="https://d3v1cntbm589mp.cloudfront.net/">
+  <link rel="canonical" href="https://francilessing.devs.dev/">
   <meta property="og:title" content="Francilessing Corp — Automatización con agentes de IA para negocios reales">
   <meta property="og:description" content="Sistemas multiagente en producción, Social CRM propio y automatización de flujos con n8n, AWS y Cloudflare.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://d3v1cntbm589mp.cloudfront.net/">
-  <meta property="og:image" content="https://d3v1cntbm589mp.cloudfront.net/assets/og-cover.png">
+  <meta property="og:url" content="https://francilessing.devs.dev/">
+  <meta property="og:image" content="https://francilessing.devs.dev/assets/og-cover.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f1512'/%3E%3Cpath d='M20 46V18h26v6H27v6h15v6H27v10z' fill='%2345d6a9'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#f4f7fa">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23171e2a'/%3E%3Cpath d='M20 46V18h26v6H27v6h15v6H27v10z' fill='%23ff9381'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/main.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="wordmark" href="#hero">Francilessing <em>Corp</em></a>
+      <a class="wordmark" href="#hero" aria-label="Francilessing Corp, inicio">
+        <span class="monogram" aria-hidden="true">FC</span>
+        <span>Francilessing Corp</span>
+      </a>
       <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menú</button>
       <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
         <a href="#propuesta">Propuesta</a>
@@ -32,43 +41,121 @@
     </div>
   </header>
 
-  <main>
-    <!-- 1. Hero -->
+  <main id="contenido">
+    <!-- 1. Hero: plano del pipeline -->
     <section id="hero" class="hero">
       <div class="wrap hero-grid">
-        <div>
-          <p class="kicker">Francilessing Corp · Argentina</p>
-          <h1>Automatización con agentes de IA para negocios reales</h1>
+        <div class="hero-copy">
+          <p class="hero-meta">FRANCILESSING CORP · ARGENTINA · 2026</p>
+          <h1>Automatización con agentes de IA para negocios <span class="mark">reales</span></h1>
           <p class="lead">Diseño, implemento y audito sistemas de agentes que trabajan en producción: código verificado, datos bajo control y flujos que se ejecutan solos.</p>
           <div class="cta-row">
             <a class="btn" href="mailto:cesar.francilessing@gmail.com?subject=Consulta%20desde%20la%20landing">Hablemos por email</a>
             <a class="btn btn-ghost" href="https://github.com/cesarfrancilessing-maker" rel="noopener">Ver GitHub</a>
           </div>
+          <p class="hero-note">implementador <b>∥</b> auditor <b>→</b> evidencia verificable</p>
         </div>
-        <div class="pipeline-card" aria-label="Cómo trabaja el sistema multiagente">
-          <p class="card-title">orca · pipeline de trabajo</p>
-          <ol>
-            <li><span class="role">implementador</span><span class="desc">escribe el código</span></li>
-            <li><span class="role">auditor</span><span class="desc">revisa en paralelo</span></li>
-            <li><span class="role">evidencia</span><span class="desc">checks reales, commit verificado</span></li>
-          </ol>
-          <p class="pipeline-status"><span class="dot" aria-hidden="true"></span> en producción desde 2026</p>
+
+        <div class="hero-sheet">
+          <svg class="sheet" viewBox="0 0 520 470" width="520" height="470" role="img" aria-labelledby="sheet-t sheet-d">
+            <title id="sheet-t">Plano del pipeline multiagente</title>
+            <desc id="sheet-d">Un agente implementador escribe el código mientras un auditor independiente lo revisa en paralelo; el resultado se convierte en evidencia verificada y se pone en producción.</desc>
+            <defs>
+              <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+                <circle cx="1.2" cy="1.2" r="1.2" fill="#cdd1d6"></circle>
+              </pattern>
+              <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0 0 L10 5 L0 10 z" class="s-arrowhead"></path>
+              </marker>
+            </defs>
+
+            <rect x="0" y="0" width="520" height="470" class="s-dots"></rect>
+
+            <text x="28" y="40" class="s-kicker s-fade" style="--d:0ms">PLANO 01 · PIPELINE MULTIAGENTE</text>
+
+            <!-- nodo implementador -->
+            <g class="s-pop" style="--d:0ms">
+              <rect x="28" y="64" width="196" height="80" rx="4" class="s-box"></rect>
+            </g>
+            <text x="42" y="100" class="s-name s-fade" style="--d:120ms">implementador</text>
+            <text x="42" y="126" class="s-sub s-fade" style="--d:180ms">escribe el código</text>
+
+            <!-- nodo auditor -->
+            <g class="s-pop" style="--d:320ms">
+              <rect x="28" y="196" width="196" height="80" rx="4" class="s-box"></rect>
+            </g>
+            <text x="42" y="232" class="s-name s-fade" style="--d:440ms">auditor</text>
+            <text x="42" y="258" class="s-sub s-fade" style="--d:500ms">revisa en paralelo</text>
+
+            <!-- conector paralelo -->
+            <line x1="121" y1="148" x2="121" y2="192" class="s-par s-fade" style="--d:560ms"></line>
+            <line x1="131" y1="148" x2="131" y2="192" class="s-par s-fade" style="--d:600ms"></line>
+
+            <!-- buses hacia evidencia -->
+            <path d="M224 104 H272" class="s-wire s-draw" pathLength="1" style="--d:640ms"></path>
+            <path d="M224 236 H272" class="s-wire s-draw" pathLength="1" style="--d:720ms"></path>
+            <path d="M272 104 V236" class="s-wire s-draw" pathLength="1" style="--d:840ms"></path>
+            <path d="M272 170 H296" class="s-wire s-draw" pathLength="1" style="--d:960ms"></path>
+            <path d="M294 170 H312" class="s-wire-arr s-fade" style="--d:1100ms" marker-end="url(#arrow)"></path>
+
+            <!-- nodo evidencia -->
+            <g class="s-pop" style="--d:820ms">
+              <rect x="312" y="122" width="188" height="96" rx="4" class="s-box"></rect>
+            </g>
+            <text x="326" y="156" class="s-name s-fade" style="--d:980ms">evidencia</text>
+            <text x="326" y="184" class="s-sub s-fade" style="--d:1040ms">checks reales</text>
+            <text x="326" y="206" class="s-sub s-fade" style="--d:1080ms">commit verificado</text>
+
+            <!-- salida -->
+            <path d="M406 218 V248" class="s-wire s-draw" pathLength="1" style="--d:1140ms"></path>
+            <path d="M406 246 V262" class="s-wire-arr s-fade" style="--d:1280ms" marker-end="url(#arrow)"></path>
+            <g class="s-pop" style="--d:1300ms">
+              <rect x="318" y="262" width="176" height="46" rx="23" fill="#fcfeff" stroke="#171e2a" stroke-width="1.5"></rect>
+              <text x="406" y="291" text-anchor="middle" class="s-out"><tspan class="s-dot">●</tspan> en producción</text>
+            </g>
+
+            <!-- marcas de redline del auditor -->
+            <rect x="20" y="188" width="212" height="96" rx="4" class="s-mark s-pop" style="--d:1420ms"></rect>
+            <text x="28" y="314" class="s-note s-fade" style="--d:1520ms">↳ revisión independiente</text>
+
+            <!-- sello -->
+            <g transform="translate(36 356) rotate(-4)">
+              <g class="s-pop" style="--d:1620ms">
+                <rect x="0" y="0" width="208" height="72" rx="4" class="s-stamp-box" stroke-width="2.5"></rect>
+                <rect x="6" y="6" width="196" height="60" rx="2" class="s-stamp-box" stroke-width="1"></rect>
+                <text x="104" y="33" text-anchor="middle" class="s-stamp-big">AUDITADO</text>
+                <text x="104" y="55" text-anchor="middle" class="s-stamp-sub">implementador ∥ auditor</text>
+              </g>
+            </g>
+
+            <!-- rótulo de plano -->
+            <g class="s-fade" style="--d:220ms">
+              <rect x="290" y="356" width="210" height="86" class="s-tb-box"></rect>
+              <line x1="290" y1="384" x2="500" y2="384" class="s-tb-line"></line>
+              <line x1="290" y1="412" x2="500" y2="412" class="s-tb-line"></line>
+              <text x="302" y="376" class="s-tb-name">FRANCILESSING CORP</text>
+              <text x="302" y="404" class="s-tb-text">PLANO 01 · PIPELINE</text>
+              <text x="302" y="432" class="s-tb-acc">REV. AUDITOR ✓</text>
+            </g>
+          </svg>
         </div>
       </div>
     </section>
 
     <!-- 2. Propuesta de valor -->
-    <section id="propuesta" class="section-alt">
-      <div class="wrap">
-        <h2>Propuesta de valor</h2>
-        <p class="section-intro">Tres capacidades concretas, en uso real hoy.</p>
-        <div class="value-grid">
-          <article class="value-card">
+    <section id="propuesta" class="section">
+      <div class="wrap prop-grid">
+        <div class="prop-head">
+          <h2>Propuesta de valor</h2>
+          <p class="section-intro">Tres capacidades concretas, en uso real hoy.</p>
+        </div>
+        <div class="prop-list">
+          <article class="prop-item" data-reveal="rise">
             <h3>Sistema multiagente Orca + Hermes</h3>
             <p>Un agente implementador y un auditor independiente trabajan en paralelo sobre cada tarea: nada se entrega sin revisión.</p>
-            <p class="mini-flow">implementador ∥ auditor → evidencia</p>
+            <p class="flow"><span>implementador</span><span class="op">∥</span><span>auditor</span><span class="op">→</span><span>evidencia</span></p>
           </article>
-          <article class="value-card">
+          <article class="prop-item" data-reveal="rise" style="--i:1">
             <h3>Social CRM propio</h3>
             <p>CRM social construido a medida: los datos viven en infraestructura local, sin dependencias de terceros ni suscripciones.</p>
             <div class="chip-row">
@@ -77,7 +164,7 @@
               <span class="chip">dashboard local</span>
             </div>
           </article>
-          <article class="value-card">
+          <article class="prop-item" data-reveal="rise" style="--i:2">
             <h3>Automatización de flujos</h3>
             <p>Flujos de negocio conectados de punta a punta: formularios, datos y despliegues convertidos en rutinas confiables.</p>
             <div class="chip-row">
@@ -91,82 +178,86 @@
     </section>
 
     <!-- 3. Proyectos -->
-    <section id="proyectos">
+    <section id="proyectos" class="section section-flush-bottom">
       <div class="wrap">
-        <h2>Proyectos</h2>
-        <p class="section-intro">Resultados medibles, no promesas.</p>
-        <div class="project-list">
-          <article class="project">
-            <div class="project-metric">
-              <span class="big">9.378 contactos</span>
-              <span class="small">32.882 sesiones · 237.227 mensajes</span>
-            </div>
+        <div class="section-head">
+          <h2>Proyectos</h2>
+          <p class="section-intro">Resultados medibles, no promesas.</p>
+        </div>
+
+        <article class="project">
+          <div class="project-metric" data-reveal="rise">
+            <span class="big">9.378 contactos</span>
+            <span class="small">32.882 sesiones · 237.227 mensajes</span>
+          </div>
+          <div class="project-body" data-reveal="rise" style="--i:1">
+            <h3>Social CRM</h3>
+            <p>CRM social propio con dashboard local: toda la historia de conversaciones organizada y consultable sin depender de servicios externos.</p>
+            <p class="result"><strong>Resultado</strong>237.227 mensajes de 9.378 contactos gestionados en un dashboard local.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Banda full-bleed: proyecto 2 -->
+      <div class="band" data-reveal="wipe">
+        <div class="wrap">
+          <article class="project project-rev">
             <div class="project-body">
-              <h3>Social CRM</h3>
-              <p>CRM social propio con dashboard local: toda la historia de conversaciones organizada y consultable sin depender de servicios externos.</p>
-              <p class="result">Resultado: 237.227 mensajes de 9.378 contactos gestionados en un dashboard local.</p>
+              <h3>Sistema multiagente en producción</h3>
+              <p>Pipeline de ingeniería sobre Orca + Hermes: mientras un agente implementa, otro audita de forma independiente con checks ejecutables.</p>
+              <p class="result"><strong>Resultado</strong>Cada entrega sale con doble revisión (implementador + auditor) y evidencia verificable.</p>
             </div>
-          </article>
-          <article class="project">
             <div class="project-metric">
               <span class="big">2 agentes en paralelo</span>
               <span class="small">implementador + auditor, por tarea</span>
             </div>
-            <div class="project-body">
-              <h3>Sistema multiagente en producción</h3>
-              <p>Pipeline de ingeniería sobre Orca + Hermes: mientras un agente implementa, otro audita de forma independiente con checks ejecutables.</p>
-              <p class="result">Resultado: cada entrega sale con doble revisión (implementador + auditor) y evidencia verificable.</p>
-            </div>
-          </article>
-          <article class="project">
-            <div class="project-metric">
-              <span class="big">&lt; 500 KB</span>
-              <span class="small">S3 + CloudFront, sin build</span>
-            </div>
-            <div class="project-body">
-              <h3>Landing en AWS</h3>
-              <p>Este sitio: estático, servido desde S3 con CloudFront y OAC, sin frameworks ni dependencias externas.</p>
-              <p class="result">Resultado: página completa en menos de 500 KB, desplegable con un solo script.</p>
-            </div>
           </article>
         </div>
+      </div>
+
+      <div class="wrap">
+        <article class="project">
+          <div class="project-metric" data-reveal="rise">
+            <span class="big">&lt; 500 KB</span>
+            <span class="small">HTML, CSS y JS estáticos · sin build</span>
+          </div>
+          <div class="project-body" data-reveal="rise" style="--i:1">
+            <h3>Landing en Vercel</h3>
+            <p>Este sitio: estático, sin frameworks ni dependencias externas de runtime, servido desde Vercel en <span class="nowrap">francilessing.devs.dev</span>.</p>
+            <p class="result"><strong>Resultado</strong>Página completa en menos de 500 KB, desplegable con un solo comando.</p>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- 4. Sobre mí -->
-    <section id="sobre-mi" class="section-alt">
+    <section id="sobre-mi" class="section">
       <div class="wrap about-grid">
-        <div>
+        <div class="about-copy">
           <h2>Sobre mí</h2>
           <p>Soy <strong>César Augusto Francilessing</strong>, de Argentina. Trabajo con agentes de IA en producción desde 2026: no demos, sino sistemas que operan todos los días y se auditan solos.</p>
           <p>Francilessing Corp es mi estructura para esos proyectos: ingeniería chica, entregada rápido y medida con evidencia. Prefiero herramientas propias y datos locales antes que cajas negras de terceros.</p>
         </div>
-        <dl class="fact-box">
-          <dt>nombre</dt><dd>César Augusto Francilessing</dd>
-          <dt>base</dt><dd>Argentina</dd>
-          <dt>agentes en producción</dt><dd>desde 2026</dd>
-          <dt>forma de trabajo</dt><dd>implementador + auditor</dd>
-        </dl>
+        <div class="fact-box" data-reveal="rise">
+          <dl>
+            <dt>nombre</dt>
+            <dd>César Augusto Francilessing</dd>
+            <dt>base</dt>
+            <dd>Argentina</dd>
+            <dt>agentes en producción</dt>
+            <dd>desde 2026</dd>
+            <dt>forma de trabajo</dt>
+            <dd>implementador + auditor</dd>
+          </dl>
+        </div>
       </div>
     </section>
 
-    <!-- 5. Contacto -->
-    <section id="contacto">
-      <div class="wrap">
-        <h2>Contacto</h2>
-        <p class="section-intro">Una línea basta. Respondo con propuestas concretas.</p>
-        <ul class="contact-list">
-          <li><span class="label">email</span> <a href="mailto:cesar.francilessing@gmail.com">cesar.francilessing@gmail.com</a></li>
-          <li><span class="label">github</span> <a href="https://github.com/cesarfrancilessing-maker" rel="noopener">github.com/cesarfrancilessing-maker</a></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 6. Recursos para postulaciones -->
-    <section id="recursos" class="section-alt">
-      <div class="wrap">
-        <h2>Recursos para postulaciones</h2>
-        <div class="kit-card">
+    <!-- 5. Recursos para postulaciones -->
+    <section id="recursos" class="section section-sunken">
+      <div class="wrap kit-band">
+        <div class="kit-copy">
+          <h2>Recursos para postulaciones</h2>
           <h3>Apply kit</h3>
           <p>Material listo para postular a programas de créditos (OpenHands, Codex for OSS y similares) con la mínima información necesaria:</p>
           <ul>
@@ -174,18 +265,32 @@
             <li>Pitch de los 3 proyectos con cifras reales.</li>
             <li>Bloque copy-paste para formularios: email, GitHub y respuesta a “What do you plan to build”.</li>
           </ul>
-          <div class="cta-row">
-            <a class="btn" href="apply-kit.html">Abrir apply kit</a>
-            <a class="btn btn-ghost" href="apply-kit.md">Versión Markdown</a>
-          </div>
         </div>
+        <div class="kit-actions">
+          <a class="btn" href="apply-kit.html">Abrir apply kit</a>
+          <a class="btn btn-ghost" href="apply-kit.md">Versión Markdown</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contacto -->
+    <section id="contacto" class="bp">
+      <div class="wrap">
+        <h2>Contacto</h2>
+        <p class="section-intro">Una línea basta. Respondo con propuestas concretas.</p>
+        <a class="contact-email" href="mailto:cesar.francilessing@gmail.com">cesar.francilessing@gmail.com</a>
+        <p class="contact-meta">
+          <span>github</span>
+          <a href="https://github.com/cesarfrancilessing-maker" rel="noopener">github.com/cesarfrancilessing-maker</a>
+        </p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      © <span id="year">2026</span> Francilessing Corp · Argentina · Hecho con agentes, auditado con evidencia.
+    <div class="wrap footer-row">
+      <span>© <span id="year">2026</span> Francilessing Corp · Argentina</span>
+      <span>Hecho con agentes, auditado con evidencia. · <a href="apply-kit.html">Apply kit</a></span>
     </div>
   </footer>
 </body>

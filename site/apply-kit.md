@@ -20,9 +20,9 @@ Versión web: `apply-kit.html`.
 2. **Local-first Social CRM.** A private CRM with a local dashboard managing
    9,378 contacts, 32,882 sessions and 237,227 messages — local data, no
    third-party dependencies.
-3. **Workflow automation + this landing on AWS.** Business flows automated with
-   n8n, AWS and Cloudflare; this static site deploys to S3 + CloudFront (OAC)
-   with one idempotent script, under 500 KB total.
+3. **Workflow automation + this landing.** Business flows automated with n8n,
+   AWS and Cloudflare; this static site deploys to Vercel with a single
+   command, under 500 KB total.
 
 ## Copy-paste para formularios
 

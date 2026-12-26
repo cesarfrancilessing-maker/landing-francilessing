@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://d3v1cntbm589mp.cloudfront.net/sitemap.xml
+Sitemap: https://francilessing.devs.dev/sitemap.xml

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>og-cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background:
+      radial-gradient(circle, #cdd1d6 1.4px, transparent 1.4px) 0 0 / 24px 24px,
+      #f4f7fa;
+    font-family: "Public Sans", system-ui, sans-serif;
+    color: #171e2a;
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 48px;
+    padding: 64px;
+    align-items: center;
+  }
+  .brand {
+    display: flex; align-items: center; gap: 12px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 18px; letter-spacing: 0.08em; color: #49505b;
+    margin-bottom: 32px;
+  }
+  .mono-fc {
+    display: grid; place-items: center;
+    width: 36px; height: 36px;
+    background: #b7191c; color: #fff;
+    border-radius: 4px;
+    font-weight: 600; font-size: 16px; letter-spacing: 0;
+  }
+  h1 {
+    font-family: "Bricolage Grotesque", "Arial Narrow", sans-serif;
+    font-size: 72px; font-weight: 700; line-height: 1.04; letter-spacing: -0.03em;
+    max-width: 13ch;
+  }
+  h1 .mark {
+    position: relative; white-space: nowrap;
+  }
+  h1 .mark::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0.02em;
+    height: 10px; background: #b7191c; transform: rotate(-0.8deg);
+  }
+  .lead { font-size: 22px; color: #49505b; margin-top: 28px; max-width: 34ch; line-height: 1.5; }
+  .meta {
+    font-family: "IBM Plex Mono", monospace; font-size: 16px; color: #49505b;
+    margin-top: 32px;
+  }
+  .meta b { color: #b7191c; font-weight: 500; }
+  .sheet {
+    background: #fcfeff;
+    border: 1px solid #9a9fa5;
+    border-radius: 8px;
+    box-shadow: 0 12px 32px rgba(23, 30, 42, 0.10);
+    padding: 16px;
+    font-family: "IBM Plex Mono", monospace;
+  }
+  .sheet svg { display: block; width: 100%; height: auto; }
+</style>
+</head>
+<body>
+  <div>
+    <div class="brand"><span class="mono-fc">FC</span> FRANCILESSING CORP · ARGENTINA</div>
+    <h1>Automatización con agentes de IA para negocios <span class="mark">reales</span></h1>
+    <p class="lead">Sistemas multiagente en producción, Social CRM con datos locales y flujos automatizados.</p>
+    <p class="meta">implementador <b>∥</b> auditor <b>→</b> evidencia · francilessing.devs.dev</p>
+  </div>
+  <div class="sheet">
+    <svg viewBox="0 0 380 420" role="img" aria-label="Plano del pipeline multiagente">
+      <defs>
+        <pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse">
+          <circle cx="1.2" cy="1.2" r="1.2" fill="#cdd1d6"></circle>
+        </pattern>
+        <marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0 0 L10 5 L0 10 z" fill="#171e2a"></path>
+        </marker>
+      </defs>
+      <rect x="0" y="0" width="380" height="420" fill="url(#d)"></rect>
+      <text x="16" y="28" font-size="14" letter-spacing="2" fill="#49505b">PLANO 01 · PIPELINE</text>
+
+      <rect x="16" y="48" width="160" height="64" rx="4" fill="#fcfeff" stroke="#171e2a" stroke-width="1.5"></rect>
+      <text x="28" y="76" font-size="17" font-weight="600" fill="#171e2a">implementador</text>
+      <text x="28" y="98" font-size="14" fill="#49505b">escribe el código</text>
+
+      <rect x="16" y="156" width="160" height="64" rx="4" fill="#fcfeff" stroke="#171e2a" stroke-width="1.5"></rect>
+      <text x="28" y="184" font-size="17" font-weight="600" fill="#171e2a">auditor</text>
+      <text x="28" y="206" font-size="14" fill="#49505b">revisa en paralelo</text>
+
+      <line x1="96" y1="112" x2="96" y2="156" stroke="#49505b" stroke-width="1.5" stroke-dasharray="4 5"></line>
+
+      <path d="M176 80 H216" fill="none" stroke="#171e2a" stroke-width="1.5"></path>
+      <path d="M176 188 H216" fill="none" stroke="#171e2a" stroke-width="1.5"></path>
+      <path d="M216 80 V188" fill="none" stroke="#171e2a" stroke-width="1.5"></path>
+      <path d="M216 134 H236" fill="none" stroke="#171e2a" stroke-width="1.5" marker-end="url(#a)"></path>
+
+      <rect x="240" y="94" width="124" height="80" rx="4" fill="#fcfeff" stroke="#171e2a" stroke-width="1.5"></rect>
+      <text x="252" y="124" font-size="17" font-weight="600" fill="#171e2a">evidencia</text>
+      <text x="252" y="146" font-size="14" fill="#49505b">checks reales</text>
+      <text x="252" y="164" font-size="14" fill="#49505b">commit verificado</text>
+
+      <path d="M302 174 V206" fill="none" stroke="#171e2a" stroke-width="1.5" marker-end="url(#a)"></path>
+      <rect x="228" y="212" width="148" height="40" rx="20" fill="#fcfeff" stroke="#171e2a" stroke-width="1.5"></rect>
+      <text x="302" y="238" text-anchor="middle" font-size="15" fill="#171e2a"><tspan fill="#b7191c">●</tspan> en producción</text>
+
+      <rect x="10" y="150" width="172" height="76" rx="4" fill="none" stroke="#b7191c" stroke-width="2" stroke-dasharray="7 6"></rect>
+      <text x="16" y="252" font-size="14" fill="#b7191c">↳ revisión independiente</text>
+
+      <g transform="translate(16 292) rotate(-4)">
+        <rect x="0" y="0" width="180" height="62" rx="4" fill="none" stroke="#b7191c" stroke-width="2.5"></rect>
+        <rect x="5" y="5" width="170" height="52" rx="2" fill="none" stroke="#b7191c" stroke-width="1"></rect>
+        <text x="90" y="30" text-anchor="middle" font-size="20" font-weight="700" letter-spacing="3" fill="#b7191c">AUDITADO</text>
+        <text x="90" y="49" text-anchor="middle" font-size="13" fill="#b7191c">implementador ∥ auditor</text>
+      </g>
+
+      <rect x="212" y="300" width="152" height="86" fill="#fcfeff" stroke="#9a9fa5"></rect>
+      <line x1="212" y1="328" x2="364" y2="328" stroke="#cdd1d6"></line>
+      <line x1="212" y1="356" x2="364" y2="356" stroke="#cdd1d6"></line>
+      <text x="222" y="320" font-size="14" font-weight="600" fill="#171e2a">FRANCILESSING CORP</text>
+      <text x="222" y="348" font-size="13" fill="#49505b">PLANO 01 · PIPELINE</text>
+      <text x="222" y="376" font-size="13" fill="#b7191c">REV. AUDITOR ✓</text>
+    </svg>
+  </div>
+</body>
+</html>
