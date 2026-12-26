@@ -205,7 +205,9 @@ no bajen de ~11 px renderizados; alternativa: ancho mínimo 300 px.
   - **expanded** `≥ 1024px`: grilla completa (6/6, 7/5, 8/4), plano del hero
     con bleed derecho, navegación horizontal.
 - Sin JS el menú mobile queda abierto/visible (el toggle solo oculta si hay
-  JS: `html.js`).
+  JS: `html.js`). El nav horizontal colapsa a botón "Menú" por debajo de
+  **900 px** (dentro de medium) porque en 768 px los seis destinos no entran
+  en una fila sin partir el header.
 
 ### 3.5 Radios, bordes, sombras
 
@@ -231,6 +233,13 @@ Sin `box-shadow` decorativo fuera de estos dos; sin bordes laterales de color
 | `--dur-draw` | `1100ms` |
 | `--ease-out` | `cubic-bezier(0.22, 1, 0.36, 1)` |
 | `--ease-inout` | `cubic-bezier(0.65, 0, 0.35, 1)` |
+
+Los revelados usan `IntersectionObserver` y traen un failsafe: si la pestaña
+está oculta (`document.visibilityState === "hidden"`, p. ej. precarga en
+segundo plano) a los 1,2 s se marcan todos como visibles, porque los
+navegadores no entregan IntersectionObserver en pestañas sin render.
+El `wipe` se aplica al hijo del elemento observado: un target con
+`clip-path: inset(0 0 100% 0)` sobre sí mismo no intersecta nunca.
 
 Reglas: solo `transform`, `opacity`, `clip-path`, `stroke-dashoffset`; nunca
 `transition: all` (siempre propiedades listadas); sin `ease-in` en UI; sin
