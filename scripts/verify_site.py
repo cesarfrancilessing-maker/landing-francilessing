@@ -2,7 +2,9 @@
 """Verificación del sitio (C2 + C3 del brief).
 
 - Todos los <img>/<link>/<script> de los HTML resuelven a archivos locales.
-- Peso total de site/ <= 500 KB.
+- Peso total de site/ <= 500 KB (presupuesto de la landing; se excluye
+  site/panel/app/, que es el bundle compilado de Cockpit GTD servido bajo
+  el panel interno protegido y no forma parte de la landing pública).
 - Tags HTML balanceados (parser con pila, elementos void excluidos).
 
 Uso: python3 scripts/verify_site.py   (exit 0 = OK)
@@ -87,10 +89,19 @@ def main():
         print(f"OK   {name}: {len(c.refs)} referencias, tags balanceados")
 
     total = 0
-    for dirpath, _dirs, files in os.walk(SITE):
+    excluido = 0
+    panel_app = os.path.join(SITE, "panel", "app")
+    for dirpath, dirs, files in os.walk(SITE):
+        # node_modules y .vercel son infraestructura local, no se despliegan
+        dirs[:] = [d for d in dirs if d not in ("node_modules", ".vercel")]
         for f in files:
-            total += os.path.getsize(os.path.join(dirpath, f))
-    print(f"site/ total: {total} bytes ({total / 1024:.1f} KB), límite {MAX_BYTES} bytes")
+            size = os.path.getsize(os.path.join(dirpath, f))
+            if dirpath == panel_app or dirpath.startswith(panel_app + os.sep):
+                excluido += size
+                continue
+            total += size
+    print(f"site/ total (sin panel/app): {total} bytes ({total / 1024:.1f} KB), límite {MAX_BYTES} bytes")
+    print(f"site/panel/app/ (bundle Cockpit GTD, fuera del presupuesto): {excluido} bytes ({excluido / 1024:.1f} KB)")
     if total > MAX_BYTES:
         ok = False
         print("FAIL: site/ supera 500 KB")

@@ -285,6 +285,13 @@ section { padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
   color: var(--muted);
   font-size: 0.9rem;
 }
+.footer-panel {
+  margin-left: 0.75rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+.footer-panel:hover { color: var(--accent); opacity: 1; }
 
 /* ---------- Apply kit ---------- */
 .kit-section pre {

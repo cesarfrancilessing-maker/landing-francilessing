@@ -1,0 +1,9 @@
+{
+  "name": "francilessing-landing",
+  "private": true,
+  "type": "module",
+  "description": "Landing Francilessing Corp + panel interno AgentID (tests con node --test tests/)",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
