@@ -105,6 +105,14 @@ Salida cruda guardada en `tests/manual/e2e-verceldev-evidence.txt`: middleware,
 funciones y estáticos de Vercel responden igual que el arnés (302/200/401 en
 todos los pasos a–e y assets del bundle con 200).
 
+
+## Ingreso real verificado (2026-12-28)
+
+- Un humano entra así: `/panel` → «Entrar con AgentID» → pantalla de espera de `auth.agentid.com` → enlace «Sign in for humans» → `console.agentmail.to/agentid/authenticate` (pide código por correo la primera vez) → elegir la casilla AgentMail (la cuenta tenía `francilessing-corp@agentmail.to`) → «Approve sign-in» → vuelve a `/api/auth/callback`, se firma `agentid_session` y se abre `/panel` con el Cockpit GTD adentro.
+- El panel quedó verificado con la sesión real: barra «Francilessing · Panel francilessing-corp@agentmail.to» y Cockpit GTD sin login propio porque se inició sesión de Supabase por enlace mágico en el mismo origen.
+- **Detalle del enlace mágico de Supabase**: Cockpit GTD pide el enlace con `emailRedirectTo = window.location.origin`, así que Supabase devuelve los tokens a `https://francilessing.devs.dev/#access_token=...` (la raíz, no `/panel/`). `site/assets/main.js` ahora reenvía esos tokens a `/panel/app/` para que el SPA los consuma (mismo origen). Si se toca el código de Cockpit GTD, lo más limpio sería pasar `window.location.href` como `emailRedirectTo`.
+- TickTick sigue sin funcionar dentro del panel (su API vive en el worker tras Cloudflare Access). «Supabase conectado» usa RLS y el usuario `cesar.francilessing@gmail.com`.
+
 ## Cómo revertir
 
 1. Borrar de Vercel las env vars `AGENTID_*`, `SESSION_SECRET`, `PANEL_ALLOWED_*`.

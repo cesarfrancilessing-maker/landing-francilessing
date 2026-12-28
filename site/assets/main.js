@@ -23,4 +23,12 @@
 
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
+
+  // Cockpit GTD (en /panel/app/) pide el enlace mágico de Supabase con
+  // redirectTo = window.location.origin, asi que Supabase devuelve los tokens a
+  // la raiz del sitio. Si la URL trae un access_token en el hash, reenviar al
+  // panel para que el SPA los consuma (mismo origen, misma sesion).
+  if (location.hash && /(?:^#|&)access_token=/.test(location.hash)) {
+    location.replace("/panel/app/" + location.hash);
+  }
 })();
