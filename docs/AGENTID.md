@@ -9,6 +9,16 @@ Middleware en `site/middleware.js` (la raíz de deploy de Vercel es `site/`).
 Sin dependencias de runtime externas: solo WebCrypto/fetch estándar
 (`@vercel/functions` se usa únicamente por el helper `next()` del middleware).
 
+## Estado en producción (2026-12-28)
+
+- Cliente AgentID registrado por el dueño en `console.agentid.com` con `npx @agentmail/agentid-cli init --name Francilessing --redirect-uri https://francilessing.devs.dev/api/auth/callback`: OIDC, scopes `openid email profile`, token auth `client_secret_basic`. Credenciales solo en `site/.env.local` local (ignorado por git) y en las env vars de Vercel.
+- Env vars cargadas en Vercel (proyecto `francilessing-landing`, Production, secret): `AGENTID_CLIENT_ID`, `AGENTID_CLIENT_SECRET`, `SESSION_SECRET`, `AGENTID_REDIRECT_URI=https://francilessing.devs.dev/api/auth/callback`.
+- Supabase `wxofcsnqnllgqadxcejc`: `uri_allow_list` ampliada con `https://francilessing.devs.dev` y `https://francilessing.devs.dev/**` (enlace mágico de Cockpit GTD en el dominio nuevo).
+- Deploy a producción hecho con `vercel --prod` desde `site/` (worktree `impl-agentid`, rama `cesarfrancilessing-maker/impl-agentid`).
+- Verificado con curl el 2026-12-28: `GET /panel` y `/panel/app/index.html` → 302 a `login.html`; `/panel/login.html` → 200; `/api/auth/me` → 401 `{"error":"sin_sesion"}`; `/api/auth/login` → 302 a `https://auth.agentid.com/v0/authorize` con `client_id`, `redirect_uri`, `state`, `nonce` y `code_challenge` (S256); el authorize responde 303 a su pantalla de ingreso.
+- **No comprobado aún**: un ingreso completo de punta a punta con una identidad AgentID real (lo prueba el dueño en `https://francilessing.devs.dev/panel`). Cualquier identidad AgentID válida entra mientras `PANEL_ALLOWED_EMAILS`/`PANEL_ALLOWED_OWNER_EMAILS` estén vacías; los datos de Cockpit GTD igual quedan protegidos por el login propio de Supabase (RLS).
+- Preguntas frecuentes del registro: la aprobación en el navegador vence (~15 min) y hay que relanzar `agentid-cli init`; si `site/.env.local` tiene credenciales dummy de pruebas, el CLI falla con "malformed AgentID credentials" — apartarlo antes.
+
 ## Qué se agregó
 
 | Ruta | Qué es |
